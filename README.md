@@ -2,11 +2,13 @@
 
 **Author:** Alexandar Vincent paulraj
 
+**Live app:** [https://bioslate.app](https://bioslate.app)
+
 **BioSlate** is a local-first scientific figure studio for biology illustrations, pathway diagrams, graphical abstracts, and journal figures. It runs entirely in the browser: open the canvas, place licensed science icons, and export SVG, 600-DPI PNG, or vector PDF.
 
 Researchers use BioSlate to build publication figures without an account, a subscription, or a cloud workspace. Figures stay on the machine in IndexedDB and in portable `.bioslate.json` project files.
 
-[Why BioSlate](#why-bioslate) · [Features](#features) · [Quick start](#quick-start) · [Icon library](#scientific-icon-library) · [FAQ](#faq)
+[Open BioSlate](https://bioslate.app) · [Why BioSlate](#why-bioslate) · [Features](#features) · [Quick start](#quick-start) · [Icon library](#scientific-icon-library) · [FAQ](#faq)
 
 ---
 
@@ -85,6 +87,8 @@ BioSlate is MIT-licensed application code. Host it as a static site, run it offl
 ---
 
 ## Quick start
+
+Use the hosted editor at [https://bioslate.app](https://bioslate.app), or run it locally:
 
 ```bash
 npm install
@@ -203,7 +207,7 @@ BioSlate covers the core scientific-figure workflow: licensed biology icons, jou
 
 ### Do I need an account to make a scientific figure?
 
-No. Open the app and start drawing. There is no sign-up, paywall, or cloud workspace.
+No. Open [https://bioslate.app](https://bioslate.app) and start drawing. There is no sign-up, paywall, or cloud workspace.
 
 ### Where are my figures stored?
 
@@ -251,4 +255,4 @@ Bundled icons keep their original licenses. Credit the authors and sources liste
 
 ---
 
-**BioSlate** — free scientific figure software for biology illustrations, pathway diagrams, and graphical abstracts. Local-first, open source, and ready for journal export.
+**BioSlate** — free scientific figure software for biology illustrations, pathway diagrams, and graphical abstracts. Local-first, open source, and ready for journal export. Try it at [https://bioslate.app](https://bioslate.app).
