@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Arimo, Arial, sans-serif;
+  color: #1c1917;
+  background: #efebe3;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.bioslate-canvas,
+.bioslate-canvas text {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.bioslate-canvas text {
+  pointer-events: none;
+}
+
+[data-testid="icon-category-bar"] {
+  scrollbar-width: thin;
+}
+

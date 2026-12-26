@@ -1,0 +1,74 @@
+[
+  {
+    "file": "activation-arrow.svg",
+    "id": "community-activation-arrow",
+    "name": "Activation arrow",
+    "category": "Arrows & Pathways",
+    "tags": ["activation", "arrow", "stimulate", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  },
+  {
+    "file": "inhibition-bar.svg",
+    "id": "community-inhibition-bar",
+    "name": "Inhibition T-bar",
+    "category": "Arrows & Pathways",
+    "tags": ["inhibition", "t-bar", "repress", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  },
+  {
+    "file": "modulation-circle.svg",
+    "id": "community-modulation-circle",
+    "name": "Modulation circle",
+    "category": "Arrows & Pathways",
+    "tags": ["modulation", "circle", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  },
+  {
+    "file": "dashed-arrow.svg",
+    "id": "community-dashed-arrow",
+    "name": "Indirect dashed arrow",
+    "category": "Arrows & Pathways",
+    "tags": ["dashed", "indirect", "arrow", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  },
+  {
+    "file": "curved-arrow.svg",
+    "id": "community-curved-arrow",
+    "name": "Curved pathway arrow",
+    "category": "Arrows & Pathways",
+    "tags": ["curved", "arrow", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  },
+  {
+    "file": "double-arrow.svg",
+    "id": "community-double-arrow",
+    "name": "Bidirectional arrow",
+    "category": "Arrows & Pathways",
+    "tags": ["bidirectional", "double", "arrow", "pathway"],
+    "source": "Community",
+    "author": "BioSlate",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "recolorable": true
+  }
+]
