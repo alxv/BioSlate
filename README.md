@@ -1,5 +1,7 @@
 # BioSlate — Free, Open-Source Scientific Figure Maker
 
+**Author:** Alexandar Vincent paulraj
+
 **BioSlate** is a local-first scientific figure studio for biology illustrations, pathway diagrams, graphical abstracts, and journal figures. It runs entirely in the browser: open the canvas, place licensed science icons, and export SVG, 600-DPI PNG, or vector PDF.
 
 Researchers use BioSlate to build publication figures without an account, a subscription, or a cloud workspace. Figures stay on the machine in IndexedDB and in portable `.bioslate.json` project files.
@@ -242,6 +244,8 @@ npm run build
 ## License
 
 Application code is MIT. See [LICENSE](LICENSE).
+
+**Author:** Alexandar Vincent paulraj
 
 Bundled icons keep their original licenses. Credit the authors and sources listed by **Copy Figure Credits** when you publish a figure.
 
